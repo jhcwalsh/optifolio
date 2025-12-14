@@ -1,0 +1,4 @@
+{
+  "name": "OptiFolio - Mean Variance Optimization",
+  "description": "A financial analysis tool that uses historical market data to perform Mean-Variance Optimization and visualize the Efficient Frontier for up to 3 assets."
+}
